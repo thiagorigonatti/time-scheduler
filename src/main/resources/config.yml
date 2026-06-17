@@ -1,0 +1,27 @@
+Worlds:
+  - world:
+      Night:
+        # find sounds ID here: https://mcsounds.net/
+        Sound: minecraft:ambient.cave
+        Difficulty: HARD
+        PvP: true
+        AnnouncingMessage: "&6It's night! difficulty now is &4%difficulty%&6, PvP &e%pvp%."
+
+      Morning:
+        Sound: minecraft:block.note_block.pling
+        Difficulty: NORMAL
+        PvP: false
+        AnnouncingMessage: "&aIt's morning! difficulty now is &b%difficulty%&a, PvP &e%pvp%."
+
+#  - another_world:
+#      Night:
+#        Sound: minecraft:entity.ender_dragon.growl
+#        Difficulty: HARD
+#        PvP: true
+#        AnnouncingMessage: "&6It's night! difficulty now is &4%difficulty%&6, PvP &e%pvp%."
+#
+#      Morning:
+#        Sound: minecraft:entity.chicken.hurt
+#        Difficulty: PEACEFUL
+#        PvP: false
+#        AnnouncingMessage: "&aIt's morning! difficulty now is &b%difficulty%&a, PvP &e%pvp%."

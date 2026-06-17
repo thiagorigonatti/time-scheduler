@@ -1,0 +1,13 @@
+author: Thiago Rigonatti
+version: 1.0.0
+api-version: 26.1
+name: TimeScheduler
+main: me.thiagorigonatti.timescheduler.TimeScheduler
+commands:
+  ts:
+    description: Reloads TimeScheduler configuration settings.
+    usage: /<command> reload.
+permissions:
+  timescheduler.announce:
+    description: Allows the player to receive scheduled announcements.
+    default: true
